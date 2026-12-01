@@ -1,0 +1,19 @@
+spring.main.web-application-type: none
+
+spring:
+  cloud:
+    openfeign:
+      client:
+        config:
+          countrylayer:
+            url: http://localhost:8090/v2
+
+client:
+  url: http://localhost:8090/v2
+  key: any-key
+
+logging:
+  level:
+    org:
+      springframework:
+        web: debug

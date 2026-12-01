@@ -1,0 +1,6 @@
+server:
+  port: 8090
+
+rate-limit:
+  # не более одного запроса за указанный интервал на один access_key
+  interval-millis: 1000
