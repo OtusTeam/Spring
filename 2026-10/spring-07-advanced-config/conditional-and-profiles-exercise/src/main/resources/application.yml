@@ -6,6 +6,8 @@ condition:
 spring:
   profiles:
     active:
+      - Oleg
+      - Peter
 
 logging:
   level:

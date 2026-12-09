@@ -6,14 +6,15 @@ docker ps
 docker run hello-world
 docker ps
 docker run hello-world
-docker ps -all
+docker ps -a
 docker run --rm hello-world
 
 docker run -it --name=ubuntu-run ubuntu bash
-docker start ubuntu-run
-docker exec -it ubuntu-run bash
+docker start -ai ubuntu-run
+docker run -d --name=ubuntu-bg ubuntu sleep 600
+docker exec -it ubuntu-bg bash
 
-docker run -d -p:8080:80 --name=my-nginx nginx
+docker run -d -p 8080:80 --name=my-nginx nginx
 docker ps -a
 curl http://localhost:8080
 docker kill my-nginx
